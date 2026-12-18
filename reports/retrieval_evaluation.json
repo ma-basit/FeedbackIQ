@@ -1,0 +1,91 @@
+{
+  "scope": {
+    "start": "2024-01-01",
+    "end": "2025-04-21",
+    "reviews": 16971
+  },
+  "method": "Fixed query keyword overlap proxy, not human-rated retrieval quality or LLM accuracy.",
+  "cases": [
+    {
+      "query": "login password authentication failure",
+      "retrieved": 5,
+      "keyword_hits": 3,
+      "keyword_precision_at_5": 0.6,
+      "example_review_ids": [
+        "ffd4eb666a7d47e1a708",
+        "4f25b2192151ee676c42",
+        "af651f964a3e2e68e853",
+        "03054d1c857558a3b466",
+        "476fbf165258cb64634b"
+      ]
+    },
+    {
+      "query": "notifications reminders alerts",
+      "retrieved": 5,
+      "keyword_hits": 5,
+      "keyword_precision_at_5": 1.0,
+      "example_review_ids": [
+        "d62941eb525f47e7e236",
+        "6db22befe13a3fb9d548",
+        "8bca2a09b2eb391dda8b",
+        "03ca1c7b834defb8ca0b",
+        "21f1800b6152ef6c75f5"
+      ]
+    },
+    {
+      "query": "calendar sync duplicate events",
+      "retrieved": 5,
+      "keyword_hits": 5,
+      "keyword_precision_at_5": 1.0,
+      "example_review_ids": [
+        "b8fa05ac72bd6f163001",
+        "e06d932af7bb1cf4f4a5",
+        "450133106fe22199d241",
+        "3c9db91c64d4710f544c",
+        "9846563eb4696cb095dc"
+      ]
+    },
+    {
+      "query": "app crashes freezing",
+      "retrieved": 5,
+      "keyword_hits": 5,
+      "keyword_precision_at_5": 1.0,
+      "example_review_ids": [
+        "1c1c46788e1b24fd8915",
+        "ad7ff8719d1f975e53f0",
+        "00c006fada36835032a6",
+        "1e5249248ba5e578d734",
+        "937b7f558bc0e201314d"
+      ]
+    },
+    {
+      "query": "subscription fees ads",
+      "retrieved": 5,
+      "keyword_hits": 5,
+      "keyword_precision_at_5": 1.0,
+      "example_review_ids": [
+        "a46b91cff0600ae6bfa0",
+        "a1fd304647b8cb8c9d7e",
+        "9a6bf200459d858e8904",
+        "cf9ab927e1bffeafd76d",
+        "88d2c582710b3b46f33d"
+      ]
+    },
+    {
+      "query": "interface navigation confusing",
+      "retrieved": 5,
+      "keyword_hits": 5,
+      "keyword_precision_at_5": 1.0,
+      "example_review_ids": [
+        "1ba686a6eb199f173e91",
+        "8bdb8bc3894da4798423",
+        "bec7560d599d5a88e97f",
+        "3d0a83dc21c825c174f2",
+        "b22f4f820e1a46786890"
+      ]
+    }
+  ],
+  "macro_keyword_precision_at_5": 0.933,
+  "out_of_vocabulary_query_abstains": true,
+  "live_llm": "not run (requires API key and --live flag)"
+}

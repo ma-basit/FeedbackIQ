@@ -1,0 +1,17 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.DS_Store
+data/raw/
+data/*.duckdb
+data/*.duckdb.wal
+data/*.tmp
+reports/live/
+
+# Personal notes and editor settings
+.vscode/
+docs/CV_NOTES.md
+docs/LEARNING_GUIDE.md
